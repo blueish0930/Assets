@@ -1,5 +1,11 @@
 # Blueish Assets
 
+## Online asset catalog
+
+[Browse the Blender Asset Library](https://blueish0930.github.io/Assets/) · [Open index.html directly](https://blueish0930.github.io/Assets/index.html)
+
+Preview and search the node assets on the GitHub Pages website. Download the asset archives from Releases below.
+
 **This repository no longer holds asset files.** Everything is distributed as archives on the
 release page — download the archive you need from there:
 
@@ -37,6 +43,12 @@ files; for the node groups, `blueish.rar` is enough.
 ---
 
 # 中文
+
+## 在线资产目录
+
+[打开 Blender 资产库网页](https://blueish0930.github.io/Assets/) · [直接打开 index.html](https://blueish0930.github.io/Assets/index.html)
+
+可以在 GitHub Pages 网页中预览和搜索节点资产。资产压缩包请从下方的 Releases 下载。
 
 **这个仓库已经不再存放资产文件。** 所有文件都以压缩包的形式放在 Releases 页面，按需下载：
 
